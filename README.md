@@ -1,8 +1,9 @@
+![Rudra Dubey — React Developer | JavaScript | MERN Stack](https://raw.githubusercontent.com/Rudra201/Rudra201/main/assets/rudra-github-banner.jpg)
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rudra201/Rudra201/main/assets/rudra-github-banner.jpg" alt="Rudra Dubey — React Developer, JavaScript and MERN Stack" width="100%" />
-
 # Rudra Dubey
+
 ### React Developer · JavaScript · MERN Stack
 
 I enjoy building interactive web applications, exploring modern technologies, and turning ideas into working projects.
