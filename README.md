@@ -1,4 +1,4 @@
-![Rudra Dubey — React Developer | JavaScript | MERN Stack](https://raw.githubusercontent.com/Rudra201/Rudra201/main/assets/rudra-github-banner.jpg)
+![Rudra Dubey — React Developer | JavaScript | MERN Stack](https://raw.githubusercontent.com/Rudra201/Rudra201/main/assets/Banner.png)
 
 <div align="center">
 
